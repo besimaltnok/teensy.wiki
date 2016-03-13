@@ -10,3 +10,5 @@
 + Programlamak için Arduino software ile entegre çalışır.
 + Komut satırında yapabildikleriniz bu cihaza güç katar.
 
+### Faydalı çalışmalar
++ [Payloads](https://github.com/besimaltnok/teensy/wiki/Payloads)

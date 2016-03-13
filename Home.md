@@ -15,3 +15,4 @@
 + [Komut satırının gücü](https://github.com/besimaltnok/teensy/wiki/Commands)
 + [Klavye kısa yolları](https://github.com/besimaltnok/teensy/wiki/Shortcuts)
 + [Programlama](https://github.com/besimaltnok/teensy/wiki/Programming)
++ [Kullanım klavuzu](https://github.com/besimaltnok/teensy/wiki/Setup)

@@ -11,8 +11,8 @@
 + Komut satırında yapabildikleriniz bu cihaza güç katar.
 
 ### Faydalı çalışmalar
++ [Kullanım klavuzu](https://github.com/besimaltnok/teensy/wiki/Setup)
 + [Payloads](https://github.com/besimaltnok/teensy/wiki/Payloads)
 + [Komut satırının gücü](https://github.com/besimaltnok/teensy/wiki/Commands)
 + [Klavye kısa yolları](https://github.com/besimaltnok/teensy/wiki/Shortcuts)
 + [Programlama](https://github.com/besimaltnok/teensy/wiki/Programming)
-+ [Kullanım klavuzu](https://github.com/besimaltnok/teensy/wiki/Setup)

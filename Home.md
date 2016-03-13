@@ -1,0 +1,12 @@
+## Teensy wiki
+
+![teensy](https://github.com/besimaltnok/teensy/blob/master/teensy3.png)
+
+### Hakkında
+
++ Programlanabilir bir aygıttır.
++ Sızma testi senaryolarında tercih edilebilir.
++ Fiziksel erişimimizin olduğu ancak zamanın kısıtlı olduğu anlarda can kurtarır :)
++ Programlamak için Arduino software ile entegre çalışır.
++ Komut satırında yapabildikleriniz bu cihaza güç katar.
+

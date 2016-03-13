@@ -1,5 +1,5 @@
 ## Payloads
 
-+ [Wifi Password Stealer](https://github.com/besimaltnok/teensy/blob/master/payloads/wifipassgrabber.c)
-+ [Downloader](https://github.com/besimaltnok/teensy/blob/master/payloads/downloader.c)
-+ [Twitter Post](https://github.com/besimaltnok/teensy/blob/master/payloads/twitterpost.c)
++ [Payload - Wifi Password Stealer](https://github.com/besimaltnok/teensy/blob/master/payloads/wifipassgrabber.c)
++ [Payload - Downloader](https://github.com/besimaltnok/teensy/blob/master/payloads/downloader.c)
++ [Payload - Twitter Post](https://github.com/besimaltnok/teensy/blob/master/payloads/twitterpost.c)

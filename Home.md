@@ -12,3 +12,4 @@
 
 ### Faydalı çalışmalar
 + [Payloads](https://github.com/besimaltnok/teensy/wiki/Payloads)
++ [Komut satırının gücü](https://github.com/besimaltnok/teensy/wiki/Commands)

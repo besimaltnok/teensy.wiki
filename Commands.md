@@ -10,6 +10,10 @@
 
 `mode con:cols=14 lines=1`
 
++ **Aktif kullanıcının şifresini değiştirme**
+
+`net user %username% *`
+
 
 ### powershell
 

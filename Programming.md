@@ -48,7 +48,7 @@ void BasveBirak(int KeyCode,int KeyCount){
 
 ```
 
-+ Aktif bir uygulama penceresini kapatmak
++ **Aktif bir uygulama penceresini kapatmak**
 
 ```python
 

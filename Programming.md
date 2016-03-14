@@ -4,3 +4,44 @@
 + Programlama da kullanabileceğiniz klavye tuşları
 
 ![keys](https://github.com/besimaltnok/teensy/blob/master/keys.png)
+
++ Windows + R
+
+```python
+void WindowsR(){
+
+    Keyboard.set_modifier(MODIFIERKEY_RIGHT_GUI);
+
+    Keyboard.set_key1(KEY_R);
+
+    Keyboard.send_now();
+
+    delay(500);
+
+    Keyboard.set_modifier(0);
+
+    Keyboard.set_key1(0);
+
+    Keyboard.send_now();
+    
+    delay(5000);
+
+}
+
+```
+
++ Herhangi bir tuşa basıp bırakmak
+
+```python
+
+void BasveBirak(int KeyCode,int KeyCount){
+	int KeyCounter=0;
+	for (KeyCounter=0; KeyCounter!=KeyCount; KeyCounter++){
+		Keyboard.set_key1(KeyCode);
+		Keyboard.send_now();
+		Keyboard.set_key1(0); 
+		Keyboard.send_now();
+	}
+}
+
+```

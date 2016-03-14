@@ -8,6 +8,8 @@
 + **Windows + R**
 
 ```python
+
+# Kullanımı : WindowsR(); 
 void WindowsR(){
 
     Keyboard.set_modifier(MODIFIERKEY_RIGHT_GUI);

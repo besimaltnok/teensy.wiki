@@ -5,7 +5,7 @@
 
 ![keys](https://github.com/besimaltnok/teensy/blob/master/keys.png)
 
-+ Windows + R
++ **Windows + R**
 
 ```python
 void WindowsR(){
@@ -30,9 +30,11 @@ void WindowsR(){
 
 ```
 
-+ Herhangi bir tuşa basıp bırakmak
++ **Herhangi bir tuşa basıp bırakmak**
 
 ```python
+
+# Kullanımı : BasveBirak(KEY_TAB, 6);
 
 void BasveBirak(int KeyCode,int KeyCount){
 	int KeyCounter=0;

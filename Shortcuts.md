@@ -1,3 +1,5 @@
+**TR**
+
 ### Teensy için Etkili Klavye Kısayolları
 
 + **Windows + R** : Komut çalıştırma modu
